@@ -2,6 +2,9 @@ version: 1
 project:
   toc:
     - file: content/Index.md
+    - file: content/Hoofdstuk1.md
+    - file: content/Hoofdstuk2.md
+    - file: content/Hoofdstuk3.md
     - file: content/Vraagstuk.md
     - file: content/voorkennis.md
 
