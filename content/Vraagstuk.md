@@ -1,4 +1,4 @@
-## Vraagstuk
+## Vraagstuk 
 Het aantal mensen op onze planeet neemt toe. Er wordt geschat dat het aantal inwoners zal stijgen tot bijna 10 miljard in 2050. Uit onderzoek blijkt dat tussen 2010 en 2050 de vraag naar voedsel zal stijgen met 35% tot 56%. Maar juist de productie van voedsel staat steeds meer onder druk. Door klimaatverandering, ontbossing en verontreinigd grondwater wordt het moeilijker om gewassen te telen op de huidige landbouwgrond. Daarnaast willen we grond en water voor meer doeleinden dan enkel landbouw gebruiken. Meer mensen voeden met minder landbouwgrond vraagt dus om een efficiëntere landbouw. Het bestrijden van ziekteverwekkers bij planten speelt daar een belangrijke rol in. Geschat wordt dat jaarlijks 20 tot 40% van de mondiale gewasproductie verloren gaat door plagen en ziekten.
 
 
