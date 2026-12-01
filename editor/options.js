@@ -1,18 +1,19 @@
-
-
 // The MyST editor for this book, served at <site>/editor/. Runs the build in editor-dist/ (see
 // plugins/editor-local.mjs) against this repository on GitHub.
 import { mountGitEditor } from "./MystEditor.js";
-
+ 
 try {
   await mountGitEditor(document.getElementById("myst"), {
     id: "editor",
     title: "MyST Editor",
     index: "myst.yml",
     docsRoot: "",
-
+ 
     backend: "github",
-    githubRepo: "NLT-modules/desinfectie",
+    githubRepo: "nlt-modules/desinfectie",
+    clientId: "Iv23liKMNVLyHXtrJ6hv",
+    tokenUrl: "https://nltdesinfectie.cfjpols.workers.dev"
+    // tokenUrl: "https://myst-editor.stanislasgroen.workers.dev/",
     // Sign-in: with no relay configured, people sign in with a fine-grained token for this repository
     // (the editor explains how). For one-click sign-in through a GitHub App, deploy the relay from
     // myst-editor/tools/github-token-relay and fill in:
@@ -28,3 +29,4 @@ try {
     `<p><a href="${window.location.pathname}">Reload the editor</a></p>` +
     "</div>";
 }
+ 
