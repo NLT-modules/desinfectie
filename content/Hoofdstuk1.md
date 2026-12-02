@@ -1,3 +1,4 @@
+(ch_1)=
 # Hoofdstuk 1
 
 Dit is een **tekst**. 
@@ -10,3 +11,9 @@ Dit is een **tekst**.
 
 Dit is een voorbeeld
 ```
+
+$$ F = m \cdot a $$ (eq_1)
+
+@eq_1 is not 
+
+![](#fig-screenshot)
