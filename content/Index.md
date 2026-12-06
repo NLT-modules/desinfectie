@@ -21,8 +21,7 @@ een NLT module
 
 {button}`Use this template <https://github.com/new?template_name=starterkit&template_owner=TUD-JB-OS>`  
 
-Originally created by  
-*Jeanna, Maaike, Niels en Sander
+Gemaakt door: Jeanna, Maaike, Niels en Sander
 
 ![](figures/cover.png)
 
